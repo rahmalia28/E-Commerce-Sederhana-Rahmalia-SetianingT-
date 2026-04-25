@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Produk | NeoStore</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+     <header>
+        <div class="container navbar">
+            <div class="logo">Neo<span>Store</span></div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="products.html">Produk</a></li>
+                	<li class="dropdown">
+  					<a href="#" class="dropbtn">Kategori ▾</a>
+    				<ul class="dropdown-content">
+        			<li><a href="products.html?cat=Cleanser">Cleanser</a></li>
+        			<li><a href="products.html?cat=Serum">Serum</a></li>
+       				<li><a href="products.html?cat=Moisturizer">Moisturizer</a></li>
+        			<li><a href="products.html?cat=Protection">Protection</a></li>
+    			</ul>
+				</li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <div class="cart-container" id="cartBtn">
+                    <span class="icon">🛒</span>
+                    <span id="cartBadge" class="badge">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Katalog Lengkap</h2>
+        <div id="allProducts" class="product-grid">
+            </div>
+    </main>
+    
+	<footer>
+   
+    <div class="container footer-clean">
+        <div class="footer-brand">
+            <div class="logo">Neo<span>Store</span></div>
+            <p>Destinasi terpercaya untuk produk skincare premium. Kami hadir untuk membantu Anda meraih kulit sehat dan glowing setiap hari.</p>
+        </div>
+        <div class="footer-contact">
+            <div class="contact-item">
+                <span>📍</span> Jl. Kecantikan No. 123, Bandung
+            </div>
+            <div class="contact-item">
+                <span>📞</span> +62 812-3456-7890
+            </div>
+            <div class="contact-item">
+                <span>✉️</span> support@neostore.id
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 NeoStore Official. Hak Cipta Dilindungi.</p>
+    </div>
+</footer>
+
+    <script src="js/script.js"></script>
+    <div id="cartModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3>Keranjang Belanja</h3>
+            <span class="close-modal">&times;</span>
+        </div>
+        <div id="cartItems" class="cart-body"></div>
+        <div class="modal-footer">
+            <div class="total-info">Total: <span id="cartTotal">Rp 0</span></div>
+            <button onclick="checkout()" class="btn-checkout">Checkout</button>
+        </div>
+    </div>
+</div>
+
+<div id="toast">Produk ditambahkan!</div>
+</body>
+</html>
